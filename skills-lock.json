@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "auth0-android": {
+      "source": "auth0/agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/auth0/skills/auth0-android/SKILL.md",
+      "computedHash": "4f26471d986862c2bec6f776c5317135839b26f5df3451f091ff2aa7ca947ce2"
+    }
+  }
+}

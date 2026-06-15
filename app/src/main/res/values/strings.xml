@@ -1,3 +1,5 @@
 <resources>
-    <string name="app_name">App Auth0</string>
+    <string name="app_name">apiAuth0</string>
+    <string name="com_auth0_domain">dev-5c7xx6izw62ps66c.us.auth0.com</string>
+    <string name="com_auth0_client_id">Sbzq8r6UmuyzgzR2k1Jg1Xs1kaLL70uA</string>
 </resources>
